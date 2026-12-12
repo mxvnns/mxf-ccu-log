@@ -102,6 +102,10 @@
     {
       "universeId": 10778312932,
       "name": "Real Plane Damage [CRASH PHYSICS]"
+    },
+    {
+      "universeId": 10778253508,
+      "name": "PlaneNG [Crash Physics]"
     }
   ]
 }
